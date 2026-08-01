@@ -1,0 +1,4 @@
+interface:
+  display_name: "Nail Vision AI"
+  short_description: "Generate reference-faithful nail visuals for Xiaohongshu."
+  default_prompt: "Use $nail-vision-ai to create a Xiaohongshu nail visual from my reference image and requirements."
